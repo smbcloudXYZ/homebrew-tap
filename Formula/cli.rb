@@ -4,17 +4,17 @@
 class Cli < Formula
   desc 'smbCloud command line interface'
   homepage 'https://github.com/smbcloudXYZ/smbcloud-cli'
-  version '1.5.0'
+  version '1.6.0'
   license 'Apache-2.0'
 
   on_macos do
     on_arm do
-      url 'https://github.com/smbcloudXYZ/smbcloud-cli/releases/download/v1.5.0/smb-macos-arm64.tar.gz'
-      sha256 '1d6ee470f2cc759c7343afe959a264dc1e5ad1185855139a52a0b1b60ad2d6a1'
+      url 'https://github.com/smbcloudXYZ/smbcloud-cli/releases/download/v1.6.0/smb-macos-arm64.tar.gz'
+      sha256 '0f6c26962345a9c29b39029cc9b1ff6ec6c12d1d3a2f531552f5c9987986465a'
     end
     on_intel do
-      url 'https://github.com/smbcloudXYZ/smbcloud-cli/releases/download/v1.5.0/smb-macos-amd64.tar.gz'
-      sha256 '4432355fb7540b98d5364d7f88b5edb1c279fb894f967c3a73d1b6f7b6a2c22e'
+      url 'https://github.com/smbcloudXYZ/smbcloud-cli/releases/download/v1.6.0/smb-macos-amd64.tar.gz'
+      sha256 'a267d301d0fd22dfe3859c0000605a48063fa47daf8403a9370a1e434235739a'
     end
   end
 
